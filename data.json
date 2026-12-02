@@ -1,8 +1,21 @@
 {
-  "generated_at": "2026-12-01T00:59:56.396968Z",
+  "generated_at": "2026-12-02T10:04:06.730450Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
+    {
+      "id": 130853,
+      "title": "Bad Monkey",
+      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "rating": 7.2,
+      "first_air_date": "2024-08-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/130853",
+      "providers": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ]
+    },
     {
       "id": 171802,
       "title": "Blade Runner 2099",
@@ -30,10 +43,36 @@
       ]
     },
     {
+      "id": 326247,
+      "title": "Fool Night",
+      "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
+      "rating": 8.9,
+      "first_air_date": "2026-11-26",
+      "poster_url": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/326247",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 275139,
+      "title": "Phony",
+      "overview": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
+      "rating": 7.3,
+      "first_air_date": "2026-10-20",
+      "poster_url": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/275139",
+      "providers": [
+        "Disney Plus",
+        "Hulu"
+      ]
+    },
+    {
       "id": 293607,
       "title": "100 Days of Deception",
       "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
-      "rating": 9.0,
+      "rating": 9.1,
       "first_air_date": "2026-10-10",
       "poster_url": "https://image.tmdb.org/t/p/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/293607",
@@ -46,7 +85,7 @@
       "id": 291507,
       "title": "The Body",
       "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "rating": 8.0,
+      "rating": 8.1,
       "first_air_date": "2026-11-11",
       "poster_url": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/291507",
@@ -56,79 +95,21 @@
       ]
     },
     {
-      "id": 326247,
-      "title": "Fool Night",
-      "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "rating": 8.8,
-      "first_air_date": "2026-11-26",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1FykcZrDyw4wZFvHndtu53tDnZ6.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/326247",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 259909,
-      "title": "Dexter: Resurrection",
-      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "rating": 8.5,
-      "first_air_date": "2025-07-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/259909",
+      "id": 247718,
+      "title": "MobLand",
+      "overview": "Two mob families clash in a war that threatens to topple empires and lives.",
+      "rating": 8.7,
+      "first_air_date": "2025-03-30",
+      "poster_url": "https://image.tmdb.org/t/p/w500/5Xc7WpWsgflfgEMoBlf9TmWhfbH.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/247718",
       "providers": [
         "fuboTV",
         "Paramount Plus Premium",
+        "Paramount Plus Essential",
         "Paramount Plus Apple TV channel",
         "Paramount+ Amazon Channel",
-        "Paramount+ Roku Premium Channel"
-      ]
-    },
-    {
-      "id": 103540,
-      "title": "Percy Jackson and the Olympians",
-      "overview": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
-      "rating": 7.3,
-      "first_air_date": "2023-12-19",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/103540",
-      "providers": [
-        "Netflix",
-        "Disney Plus",
-        "Hulu",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 1434,
-      "title": "Family Guy",
-      "overview": "Sick, twisted, politically incorrect and Freakin' Sweet animated series featuring the adventures of the dysfunctional Griffin family. Bumbling Peter and long-suffering Lois have three kids. Stewie (a brilliant but sadistic baby bent on killing his mother and taking over the world), Meg (the oldest, and is the most unpopular girl in town) and Chris (the middle kid, he's not very bright but has a passion for movies). The final member of the family is Brian - a talking dog and much more than a pet, he keeps Stewie in check whilst sipping Martinis and sorting through his own life issues.",
-      "rating": 7.4,
-      "first_air_date": "1999-01-31",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3PFsEuAiyLkWsP4GG6dIV37Q6gu.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/1434",
-      "providers": [
-        "Hulu",
-        "fuboTV",
-        "YouTube TV",
-        "FXNow",
-        "Adult Swim",
-        "FOX One Amazon Channel",
-        "FOX One"
-      ]
-    },
-    {
-      "id": 81723,
-      "title": "The Gilded Age",
-      "overview": "It's 1882 and the Gilded Age is in full swing when Marian Brook moves in with her rigidly conventional aunts in New York City. With the help of Peggy Scott, an African-American woman masquerading as her maid, Marian gets caught up in the dazzling lives of her rich neighbors as she struggles to decide between adhering to the rules or forging her own path.",
-      "rating": 7.7,
-      "first_air_date": "2022-01-24",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tdsuFe0JVLqjxfptElRA9YFJcUE.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/81723",
-      "providers": [
-        "HBO Max Amazon Channel",
-        "Spectrum On Demand",
-        "HBO Max"
+        "Paramount+ Roku Premium Channel",
+        "Spectrum On Demand"
       ]
     },
     {
@@ -141,6 +122,21 @@
       "tmdb_url": "https://www.themoviedb.org/tv/213375",
       "providers": [
         "Disney Plus"
+      ]
+    },
+    {
+      "id": 218347,
+      "title": "Sweetpea",
+      "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
+      "rating": 7.5,
+      "first_air_date": "2024-10-10",
+      "poster_url": "https://image.tmdb.org/t/p/w500/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/218347",
+      "providers": [
+        "Philo",
+        "Starz Amazon Channel",
+        "Starz",
+        "Starz Roku Premium Channel"
       ]
     }
   ]
