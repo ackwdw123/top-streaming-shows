@@ -1,15 +1,28 @@
 {
-  "generated_at": "2026-12-02T10:04:06.730450Z",
+  "generated_at": "2026-12-03T14:26:23.123816Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
+    {
+      "id": 294607,
+      "title": "Trinity",
+      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "rating": 5.7,
+      "first_air_date": "2026-12-01",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/294607",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
     {
       "id": 130853,
       "title": "Bad Monkey",
       "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
       "rating": 7.2,
       "first_air_date": "2024-08-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "poster_url": "https://image.tmdb.org/t/p/w500/sDbpr5VoxlcQvzvWFECr7bXCAwg.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/130853",
       "providers": [
         "Apple TV",
@@ -17,10 +30,49 @@
       ]
     },
     {
+      "id": 101352,
+      "title": "Panchayat",
+      "overview": "Panchayat is a comedy-drama, which captures the journey of an engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh. Stuck between crazy villagers and a difficult village lifestyle Abhishek starts his job with the sole motivation of getting out of there as soon as possible, for which he even prepares for CAT.",
+      "rating": 8.2,
+      "first_air_date": "2020-03-05",
+      "poster_url": "https://image.tmdb.org/t/p/w500/88SrKf1qnkhiCUp4HYkETyWPuoy.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/101352",
+      "providers": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ]
+    },
+    {
+      "id": 291507,
+      "title": "The Body",
+      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "rating": 8.0,
+      "first_air_date": "2026-11-11",
+      "poster_url": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/291507",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 343798,
+      "title": "World War II: Behind Enemy Lines",
+      "overview": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
+      "rating": 6.6,
+      "first_air_date": "2026-12-02",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/343798",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
       "id": 171802,
       "title": "Blade Runner 2099",
       "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-      "rating": 6.1,
+      "rating": 6.2,
       "first_air_date": "2026-11-24",
       "poster_url": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/171802",
@@ -43,54 +95,34 @@
       ]
     },
     {
-      "id": 326247,
-      "title": "Fool Night",
-      "overview": "In a sunless future where humans become plants to make oxygen, a desperate young man begins the transformation — and unearths a deep-rooted conspiracy.",
-      "rating": 8.9,
-      "first_air_date": "2026-11-26",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qZb0FSpnL1vJSNl742oupBOIE3Z.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/326247",
+      "id": 153312,
+      "title": "Tulsa King",
+      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "rating": 8.3,
+      "first_air_date": "2022-11-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/153312",
       "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
       ]
     },
     {
-      "id": 275139,
-      "title": "Phony",
-      "overview": "After waking up from a freak car accident, Sonny discovers that his mother has been replaced by an impostor.",
-      "rating": 7.3,
-      "first_air_date": "2026-10-20",
-      "poster_url": "https://image.tmdb.org/t/p/w500/iCyQc8cSSHkxUHbkvzbC77owALt.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/275139",
-      "providers": [
-        "Disney Plus",
-        "Hulu"
-      ]
-    },
-    {
-      "id": 293607,
-      "title": "100 Days of Deception",
-      "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
-      "rating": 9.1,
-      "first_air_date": "2026-10-10",
-      "poster_url": "https://image.tmdb.org/t/p/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/293607",
+      "id": 37854,
+      "title": "One Piece",
+      "overview": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
+      "rating": 8.8,
+      "first_air_date": "1999-10-20",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/37854",
       "providers": [
         "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 291507,
-      "title": "The Body",
-      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "rating": 8.1,
-      "first_air_date": "2026-11-11",
-      "poster_url": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/291507",
-      "providers": [
-        "Netflix",
+        "Hulu",
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel",
         "Netflix Standard with Ads"
       ]
     },
@@ -110,33 +142,6 @@
         "Paramount+ Amazon Channel",
         "Paramount+ Roku Premium Channel",
         "Spectrum On Demand"
-      ]
-    },
-    {
-      "id": 213375,
-      "title": "VisionQuest",
-      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "rating": 8.2,
-      "first_air_date": "2026-10-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/213375",
-      "providers": [
-        "Disney Plus"
-      ]
-    },
-    {
-      "id": 218347,
-      "title": "Sweetpea",
-      "overview": "Rhiannon Lewis doesn't make much of an impression - people walk past her in the street without a second glance. That is until she is pushed over the edge and loses control. Rhiannon's life transforms, but can she keep her killer secret?",
-      "rating": 7.5,
-      "first_air_date": "2024-10-10",
-      "poster_url": "https://image.tmdb.org/t/p/w500/A4A0juWk4ofqP6Q0TFY6CRhcCAa.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/218347",
-      "providers": [
-        "Philo",
-        "Starz Amazon Channel",
-        "Starz",
-        "Starz Roku Premium Channel"
       ]
     }
   ]
