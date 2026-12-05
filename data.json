@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-04T20:17:12.801329Z",
+  "generated_at": "2026-12-05T19:51:45.688065Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
-    {
-      "id": 288672,
-      "title": "Pride and Prejudice",
-      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-      "rating": 5.3,
-      "first_air_date": "2026-12-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/288672",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
     {
       "id": 157061,
       "title": "The Devil's Hour",
@@ -46,10 +33,23 @@
       ]
     },
     {
+      "id": 233732,
+      "title": "All the Love Our Hearts Carry",
+      "overview": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
+      "rating": 9.2,
+      "first_air_date": "2026-12-04",
+      "poster_url": "https://image.tmdb.org/t/p/w500/i48guVmXv43Ki3c4bIRwhomBWZm.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/233732",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
       "id": 294607,
       "title": "Trinity",
       "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "rating": 5.9,
+      "rating": 5.8,
       "first_air_date": "2026-12-01",
       "poster_url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/294607",
@@ -59,29 +59,16 @@
       ]
     },
     {
-      "id": 334379,
-      "title": "Empress of Flames",
-      "overview": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
-      "rating": 7.0,
+      "id": 288672,
+      "title": "Pride and Prejudice",
+      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+      "rating": 5.8,
       "first_air_date": "2026-12-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/334379",
+      "poster_url": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/288672",
       "providers": [
         "Netflix",
         "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 254630,
-      "title": "12 12 12",
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "rating": 6.3,
-      "first_air_date": "2026-11-12",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/254630",
-      "providers": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
       ]
     },
     {
@@ -98,21 +85,29 @@
       ]
     },
     {
-      "id": 45790,
-      "title": "JoJo's Bizarre Adventure",
-      "overview": "Follow the intergenerational feud between the Joestar Family and various forces of evil, the most prominent of which is Dio Brando and his followers.",
-      "rating": 8.6,
-      "first_air_date": "2012-10-06",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ogAWwbh3frWtiTyyXrZaVFtqCgp.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/45790",
+      "id": 340516,
+      "title": "The December Breeze",
+      "overview": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
+      "rating": 8.0,
+      "first_air_date": "2026-12-04",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zQja6C0VzMnzJdjgKCVBMe0PAuK.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/340516",
       "providers": [
         "Netflix",
-        "Amazon Prime Video",
-        "Hulu",
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel",
-        "Netflix Standard with Ads",
-        "Amazon Prime Video with Ads"
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 254630,
+      "title": "12 12 12",
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "rating": 6.3,
+      "first_air_date": "2026-11-12",
+      "poster_url": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/254630",
+      "providers": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
       ]
     },
     {
