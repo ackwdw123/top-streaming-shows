@@ -1,13 +1,29 @@
 {
-  "generated_at": "2026-12-06T19:51:28.711438Z",
+  "generated_at": "2026-12-08T01:15:00.398134Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
     {
+      "id": 64840,
+      "title": "Signal",
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "rating": 8.1,
+      "first_air_date": "2016-01-22",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/64840",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video",
+        "Netflix Standard with Ads",
+        "Amazon Prime Video with Ads",
+        "Tencent Video"
+      ]
+    },
+    {
       "id": 258862,
       "title": "Sacred Jewel",
       "overview": "In 1258, with defeat looming after nearly three decades of war against the Mongols, Goryeo's emperor orders the Sacred Jewel of Avalokitesvara retrieved. An elite Yabyeolcho unit leaves Gangdo to find this last hope, crossing ravaged lands and the Baekdu-daegan while evading Mongol forces. Reaching the mainland, they find Goryeo devastated and are soon pursued by the Mongols' deadliest unit.",
-      "rating": 7.3,
+      "rating": 8.0,
       "first_air_date": "2026-12-05",
       "poster_url": "https://image.tmdb.org/t/p/w500/fOQiU9RNvQDhvkGGhAS1PsphZmL.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/258862",
@@ -17,65 +33,10 @@
       ]
     },
     {
-      "id": 171802,
-      "title": "Blade Runner 2099",
-      "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-      "rating": 6.2,
-      "first_air_date": "2026-11-24",
-      "poster_url": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/171802",
-      "providers": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ]
-    },
-    {
-      "id": 259909,
-      "title": "Dexter: Resurrection",
-      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "rating": 8.5,
-      "first_air_date": "2025-07-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/259909",
-      "providers": [
-        "fuboTV",
-        "Paramount Plus Premium",
-        "Paramount Plus Apple TV channel",
-        "Paramount+ Amazon Channel",
-        "Paramount+ Roku Premium Channel"
-      ]
-    },
-    {
-      "id": 294607,
-      "title": "Trinity",
-      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "rating": 5.8,
-      "first_air_date": "2026-12-01",
-      "poster_url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/294607",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 84773,
-      "title": "The Lord of the Rings: The Rings of Power",
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "rating": 7.2,
-      "first_air_date": "2022-09-01",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/84773",
-      "providers": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ]
-    },
-    {
       "id": 72748,
       "title": "Strike",
       "overview": "A war veteran turned private detective operates out of a tiny office in London’s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
-      "rating": 7.2,
+      "rating": 7.3,
       "first_air_date": "2017-08-27",
       "poster_url": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/72748",
@@ -101,42 +62,92 @@
       ]
     },
     {
-      "id": 291507,
-      "title": "The Body",
-      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "rating": 8.1,
-      "first_air_date": "2026-11-11",
-      "poster_url": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/291507",
+      "id": 290856,
+      "title": "Marshals",
+      "overview": "With the Yellowstone Ranch behind him, Kayce Dutton joins an elite unit of U.S. Marshals, combining his skills as a cowboy and Navy SEAL to bring range justice to Montana, where he and his teammates must balance family, duty and the high psychological cost that comes with serving as the last line of defense in the region's war on violence.",
+      "rating": 8.0,
+      "first_air_date": "2026-03-01",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zV1MRb6eqx6Uj3NSXquZFfz75pa.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/290856",
+      "providers": [
+        "fuboTV",
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "YouTube TV",
+        "Paramount+ Roku Premium Channel"
+      ]
+    },
+    {
+      "id": 294607,
+      "title": "Trinity",
+      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "rating": 6.0,
+      "first_air_date": "2026-12-01",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/294607",
       "providers": [
         "Netflix",
         "Netflix Standard with Ads"
       ]
     },
     {
-      "id": 157061,
-      "title": "The Devil's Hour",
-      "overview": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
-      "rating": 7.2,
-      "first_air_date": "2022-10-28",
-      "poster_url": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/157061",
+      "id": 171802,
+      "title": "Blade Runner 2099",
+      "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+      "rating": 6.2,
+      "first_air_date": "2026-11-24",
+      "poster_url": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/171802",
       "providers": [
         "Amazon Prime Video",
         "Amazon Prime Video with Ads"
       ]
     },
     {
-      "id": 288672,
-      "title": "Pride and Prejudice",
-      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-      "rating": 5.8,
-      "first_air_date": "2026-12-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/288672",
+      "id": 84773,
+      "title": "The Lord of the Rings: The Rings of Power",
+      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "rating": 7.2,
+      "first_air_date": "2022-09-01",
+      "poster_url": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/84773",
       "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ]
+    },
+    {
+      "id": 259909,
+      "title": "Dexter: Resurrection",
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "rating": 8.5,
+      "first_air_date": "2025-07-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/259909",
+      "providers": [
+        "fuboTV",
+        "Paramount Plus Premium",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
+      ]
+    },
+    {
+      "id": 153312,
+      "title": "Tulsa King",
+      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "rating": 8.3,
+      "first_air_date": "2022-11-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/153312",
+      "providers": [
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
       ]
     }
   ]
