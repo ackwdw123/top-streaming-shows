@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:46:05.238284Z",
+  "generated_at": "2026-12-17T17:38:10.818146Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
@@ -17,32 +17,6 @@
       ]
     },
     {
-      "id": 230003,
-      "title": "The Cage",
-      "overview": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
-      "rating": 6.7,
-      "first_air_date": "2024-11-08",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/230003",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 107113,
-      "title": "Only Murders in the Building",
-      "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-      "rating": 8.4,
-      "first_air_date": "2021-08-31",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/107113",
-      "providers": [
-        "Disney Plus",
-        "Hulu"
-      ]
-    },
-    {
       "id": 224377,
       "title": "Harry Potter",
       "overview": "There is nothing special about Harry Potter - at least that's what his Aunt Petunia always says. On his 11th birthday, a letter of admittance to Hogwarts School of Witchcraft and Wizardry opens up a hidden world for Harry: one of fun, friendship and magic. But with this new adventure comes great risk as Harry is forced to face a dangerous enemy from his past.",
@@ -52,6 +26,48 @@
       "tmdb_url": "https://www.themoviedb.org/tv/224377",
       "providers": [
         "HBO Max"
+      ]
+    },
+    {
+      "id": 230003,
+      "title": "The Cage",
+      "overview": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
+      "rating": 6.6,
+      "first_air_date": "2024-11-08",
+      "poster_url": "https://image.tmdb.org/t/p/w500/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/230003",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 256726,
+      "title": "Tantara",
+      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
+      "rating": 7.8,
+      "first_air_date": "2026-12-11",
+      "poster_url": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/256726",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 153312,
+      "title": "Tulsa King",
+      "overview": "New York mafia capo Dwight \"The General\" Manfredi is released from prison after 25 years and exiled by his boss to set up shop in Tulsa, Oklahoma. Realizing that his mob family may not have his best interests in mind, Dwight slowly builds a crew.",
+      "rating": 8.3,
+      "first_air_date": "2022-11-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/153312",
+      "providers": [
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
       ]
     },
     {
@@ -84,26 +100,26 @@
       ]
     },
     {
-      "id": 256726,
-      "title": "Tantara",
-      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "rating": 7.8,
-      "first_air_date": "2026-12-11",
-      "poster_url": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/256726",
+      "id": 107113,
+      "title": "Only Murders in the Building",
+      "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+      "rating": 8.4,
+      "first_air_date": "2021-08-31",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/107113",
       "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
+        "Disney Plus",
+        "Hulu"
       ]
     },
     {
-      "id": 336108,
-      "title": "Grifters",
-      "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-      "rating": 5.9,
-      "first_air_date": "2026-12-09",
-      "poster_url": "https://image.tmdb.org/t/p/w500/sONdbtoSqilB2I8QXio1Edo8ghR.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/336108",
+      "id": 291507,
+      "title": "The Body",
+      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "rating": 8.0,
+      "first_air_date": "2026-11-11",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/291507",
       "providers": [
         "Netflix",
         "Netflix Standard with Ads"
@@ -125,19 +141,6 @@
         "MGM Plus Roku Premium Channel",
         "MGM Plus",
         "Spectrum On Demand",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 331822,
-      "title": "Sunshine Girls",
-      "overview": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
-      "rating": 7.0,
-      "first_air_date": "2026-12-15",
-      "poster_url": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/331822",
-      "providers": [
-        "Netflix",
         "Netflix Standard with Ads"
       ]
     }
