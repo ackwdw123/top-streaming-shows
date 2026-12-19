@@ -1,21 +1,8 @@
 {
-  "generated_at": "2026-12-18T17:22:12.026353Z",
+  "generated_at": "2026-12-19T16:30:17.808922Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
-    {
-      "id": 289729,
-      "title": "Unaccustomed Earth",
-      "overview": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-      "rating": 5.8,
-      "first_air_date": "2026-12-17",
-      "poster_url": "https://image.tmdb.org/t/p/w500/1XV6J5bX6u9AW0HdFKnxUOnsRob.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/289729",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
     {
       "id": 153312,
       "title": "Tulsa King",
@@ -30,19 +17,6 @@
         "Paramount Plus Apple TV channel",
         "Paramount+ Amazon Channel",
         "Paramount+ Roku Premium Channel"
-      ]
-    },
-    {
-      "id": 283220,
-      "title": "Quiztopia",
-      "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
-      "rating": 4.4,
-      "first_air_date": "2026-12-17",
-      "poster_url": "https://image.tmdb.org/t/p/w500/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/283220",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
       ]
     },
     {
@@ -62,19 +36,6 @@
       ]
     },
     {
-      "id": 291074,
-      "title": "ted: the animated series",
-      "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-      "rating": 8.0,
-      "first_air_date": "2026-12-17",
-      "poster_url": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/291074",
-      "providers": [
-        "Peacock Premium",
-        "Peacock Premium Plus"
-      ]
-    },
-    {
       "id": 256726,
       "title": "Tantara",
       "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
@@ -84,6 +45,22 @@
       "tmdb_url": "https://www.themoviedb.org/tv/256726",
       "providers": [
         "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 220542,
+      "title": "The Apothecary Diaries",
+      "overview": "Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+      "rating": 8.7,
+      "first_air_date": "2023-10-22",
+      "poster_url": "https://image.tmdb.org/t/p/w500/sJZcy8QsOPuRPiCfoCWVB3r9Ohg.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/220542",
+      "providers": [
+        "Netflix",
+        "Hulu",
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel",
         "Netflix Standard with Ads"
       ]
     },
@@ -100,6 +77,19 @@
       ]
     },
     {
+      "id": 254630,
+      "title": "12 12 12",
+      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
+      "rating": 6.1,
+      "first_air_date": "2026-11-12",
+      "poster_url": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/254630",
+      "providers": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ]
+    },
+    {
       "id": 292741,
       "title": "Nocturne",
       "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
@@ -113,28 +103,42 @@
       ]
     },
     {
-      "id": 254630,
-      "title": "12 12 12",
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "rating": 6.0,
-      "first_air_date": "2026-11-12",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/254630",
+      "id": 330808,
+      "title": "Beyond Society",
+      "overview": "The story of Flight 571 did not end on the day the survivors were rescued from the Andes. For them, and for the families of those who did not return, the hardest part was about to begin. Whilst silence reigned amongst those directly involved, the rest of the world continued to try to understand what had happened through books, films and documentaries. But how does one rebuild a life after such a tragedy?",
+      "rating": 8.5,
+      "first_air_date": "2026-12-18",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/330808",
       "providers": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
+        "Netflix",
+        "Netflix Standard with Ads"
       ]
     },
     {
-      "id": 284200,
-      "title": "Liao Zhai",
-      "overview": "A mysterious beauty’s severed head appears in the bustling marketplace. A fox spirit, trapped in the treacherous depths of human desire, struggles to escape her fate. When the Judge of the Underworld descends to swap heads and hearts, chaos erupts. A paper doll awakens to life with the final stroke of a brush, a wooden puppet grows a beating heart, and a withered tree stirs with forbidden longing. In this world where the boundaries between flesh and fantasy blur, ancient magic and human folly collide—revealing that even the most lifeless things may hunger for a soul.",
-      "rating": 7.2,
-      "first_air_date": "2026-12-16",
-      "poster_url": "https://image.tmdb.org/t/p/w500/c3YB3GuORVLbvu5D3Hr7PVmbpBV.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/284200",
+      "id": 283220,
+      "title": "Quiztopia",
+      "overview": "In an alternate Japan, a charismatic host runs a deadly quiz where winners get any wish and losers pay dearly. His world unravels when rebels target him.",
+      "rating": 5.2,
+      "first_air_date": "2026-12-17",
+      "poster_url": "https://image.tmdb.org/t/p/w500/fBSI61BqrbpW6LXTFXl5JfxlgbT.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/283220",
       "providers": [
-        "Tencent Video"
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 291074,
+      "title": "ted: the animated series",
+      "overview": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+      "rating": 8.0,
+      "first_air_date": "2026-12-17",
+      "poster_url": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/291074",
+      "providers": [
+        "Peacock Premium",
+        "Peacock Premium Plus"
       ]
     }
   ]
