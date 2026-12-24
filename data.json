@@ -1,13 +1,26 @@
 {
-  "generated_at": "2026-12-23T18:38:54.767278Z",
+  "generated_at": "2026-12-24T18:17:15.401895Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
     {
+      "id": 82596,
+      "title": "Emily in Paris",
+      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "rating": 7.5,
+      "first_air_date": "2020-10-02",
+      "poster_url": "https://image.tmdb.org/t/p/w500/c0bkO416OU7YGdOFktk45H8REgL.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/82596",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
       "id": 254630,
       "title": "12 12 12",
       "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "rating": 6.1,
+      "rating": 6.2,
       "first_air_date": "2026-11-12",
       "poster_url": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/254630",
@@ -30,6 +43,18 @@
       ]
     },
     {
+      "id": 342075,
+      "title": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
+      "overview": "With Night Raven College buzzing with excitement about the upcoming Interdorm Spelldrive Tournament, and Leona Kingscholar, housewarden of Savanaclaw House, fiercely determined to win, a series of mysterious accidents begin to plague the students. At the headmage's request, Yu and Grim begin to investigate, only to uncover a shocking truth.",
+      "rating": null,
+      "first_air_date": "2026-12-23",
+      "poster_url": "https://image.tmdb.org/t/p/w500/62yzhQbEABzWWXeXitW0ZQBr1UV.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/342075",
+      "providers": [
+        "Hulu"
+      ]
+    },
+    {
       "id": 259909,
       "title": "Dexter: Resurrection",
       "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
@@ -40,6 +65,22 @@
       "providers": [
         "fuboTV",
         "Paramount Plus Premium",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
+      ]
+    },
+    {
+      "id": 296244,
+      "title": "Frisco King",
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "rating": 8.6,
+      "first_air_date": "2026-12-18",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/296244",
+      "providers": [
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
         "Paramount Plus Apple TV channel",
         "Paramount+ Amazon Channel",
         "Paramount+ Roku Premium Channel"
@@ -91,55 +132,13 @@
       ]
     },
     {
-      "id": 296244,
-      "title": "Frisco King",
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "rating": 8.4,
-      "first_air_date": "2026-12-18",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/296244",
-      "providers": [
-        "Paramount Plus Premium",
-        "Paramount Plus Essential",
-        "Paramount Plus Apple TV channel",
-        "Paramount+ Amazon Channel",
-        "Paramount+ Roku Premium Channel"
-      ]
-    },
-    {
-      "id": 249522,
-      "title": "Beast Games",
-      "overview": "I gathered 1,000 people to fight for $5,000,000, the LARGEST cash prize in TV history! We're also giving away a private island, Lamborghinis, and millions more in cash throughout the competition! Go watch to see the greatest show ever made!",
-      "rating": 7.3,
-      "first_air_date": "2024-12-19",
-      "poster_url": "https://image.tmdb.org/t/p/w500/pxuXTR0iyBm2bMVzP5U9W9JA1JF.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/249522",
-      "providers": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ]
-    },
-    {
-      "id": 84773,
-      "title": "The Lord of the Rings: The Rings of Power",
-      "overview": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
-      "rating": 7.2,
-      "first_air_date": "2022-09-01",
-      "poster_url": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/84773",
-      "providers": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ]
-    },
-    {
-      "id": 313346,
-      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
-      "overview": "Rein spent years enhancing his guildmates’ gear with magic, only to be expelled the moment he enchanted everything. Unfazed, Rein steals back his magic, pours it into his own sword, and makes the best of his newfound freedom as he sets off as an adventurer. Along the way, Rein gathers a band of fellow outcasts and together they fight monsters and carve out their place in an enchanted world.",
-      "rating": 8.5,
-      "first_air_date": "2026-10-07",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rncb111IIBmIIO9I9ENW0Xc8mca.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/313346",
+      "id": 230050,
+      "title": "A Returner's Magic Should Be Special",
+      "overview": "In a land dominated by the formidable Shadow Worlds, most of humanity has been destroyed. To rescue their planet from impending doom, six brave heroes fight a perilous battle…and fail. But there’s a glimpse of hope when Desir, one of the last mages, is suddenly sent back in time 13 years! Now armed with knowledge of the grim future, can he alter the course of history and save the world?",
+      "rating": 7.1,
+      "first_air_date": "2023-10-08",
+      "poster_url": "https://image.tmdb.org/t/p/w500/svwCvfLCUqc5tn85lijkKqTXQLF.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/230050",
       "providers": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
