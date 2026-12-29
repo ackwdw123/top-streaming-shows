@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:57:54.926019Z",
+  "generated_at": "2026-12-29T19:36:42.141812Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
@@ -14,47 +14,6 @@
       "providers": [
         "HBO Max Amazon Channel",
         "HBO Max"
-      ]
-    },
-    {
-      "id": 224021,
-      "title": "The Åre Murders",
-      "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
-      "rating": 6.7,
-      "first_air_date": "2025-02-06",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/224021",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 259909,
-      "title": "Dexter: Resurrection",
-      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "rating": 8.6,
-      "first_air_date": "2025-07-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/259909",
-      "providers": [
-        "fuboTV",
-        "Paramount Plus Premium",
-        "Paramount Plus Apple TV channel",
-        "Paramount+ Amazon Channel",
-        "Paramount+ Roku Premium Channel"
-      ]
-    },
-    {
-      "id": 341099,
-      "title": "Spirit Circle",
-      "overview": "Fuuta learns he's tied to a transfer student through past lives, and she vows to destroy his soul for its sin.",
-      "rating": 6.7,
-      "first_air_date": "2026-12-27",
-      "poster_url": "https://image.tmdb.org/t/p/w500/p6m72lwAFGxhIYLsyopwGkZ3CnA.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/341099",
-      "providers": [
-        "Crunchyroll Amazon Channel"
       ]
     },
     {
@@ -74,16 +33,32 @@
       ]
     },
     {
-      "id": 254630,
-      "title": "12 12 12",
-      "overview": "A heist takes 12 months to plan, 12 hours to execute—and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
-      "rating": 6.1,
-      "first_air_date": "2026-11-12",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8q6BvFQuKM1Rud4E9NQDaMGy9EL.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/254630",
+      "id": 259909,
+      "title": "Dexter: Resurrection",
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "rating": 8.6,
+      "first_air_date": "2025-07-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/259909",
       "providers": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
+        "fuboTV",
+        "Paramount Plus Premium",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
+      ]
+    },
+    {
+      "id": 224021,
+      "title": "The Åre Murders",
+      "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
+      "rating": 6.7,
+      "first_air_date": "2025-02-06",
+      "poster_url": "https://image.tmdb.org/t/p/w500/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/224021",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
       ]
     },
     {
@@ -113,10 +88,23 @@
       ]
     },
     {
+      "id": 207347,
+      "title": "Blue Box",
+      "overview": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
+      "rating": 7.8,
+      "first_air_date": "2024-10-03",
+      "poster_url": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/207347",
+      "providers": [
+        "Netflix",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
       "id": 296244,
       "title": "Frisco King",
       "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "rating": 8.3,
+      "rating": 8.2,
       "first_air_date": "2026-12-18",
       "poster_url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/296244",
@@ -129,22 +117,28 @@
       ]
     },
     {
-      "id": 124364,
-      "title": "FROM",
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "rating": 8.5,
-      "first_air_date": "2022-02-20",
-      "poster_url": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/124364",
+      "id": 291507,
+      "title": "The Body",
+      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "rating": 8.1,
+      "first_air_date": "2026-11-11",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/291507",
       "providers": [
         "Netflix",
-        "fuboTV",
-        "MGM+ Amazon Channel",
-        "Philo",
-        "MGM Plus Roku Premium Channel",
-        "MGM Plus",
-        "Spectrum On Demand",
         "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 107113,
+      "title": "Only Murders in the Building",
+      "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
+      "rating": 8.4,
+      "first_air_date": "2021-08-31",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/107113",
+      "providers": [
+        "Hulu"
       ]
     }
   ]
