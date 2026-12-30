@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:36:42.141812Z",
+  "generated_at": "2026-12-30T23:18:47.952633Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
@@ -17,19 +17,35 @@
       ]
     },
     {
-      "id": 64840,
-      "title": "Signal",
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
-      "rating": 8.1,
-      "first_air_date": "2016-01-22",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/64840",
+      "id": 124364,
+      "title": "FROM",
+      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "rating": 8.5,
+      "first_air_date": "2022-02-20",
+      "poster_url": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/124364",
       "providers": [
         "Netflix",
-        "Amazon Prime Video",
-        "Netflix Standard with Ads",
-        "Amazon Prime Video with Ads",
-        "Tencent Video"
+        "fuboTV",
+        "MGM+ Amazon Channel",
+        "Philo",
+        "MGM Plus Roku Premium Channel",
+        "MGM Plus",
+        "Spectrum On Demand",
+        "Netflix Standard with Ads"
+      ]
+    },
+    {
+      "id": 248830,
+      "title": "Stick",
+      "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
+      "rating": 7.4,
+      "first_air_date": "2025-06-03",
+      "poster_url": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/248830",
+      "providers": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
       ]
     },
     {
@@ -49,62 +65,27 @@
       ]
     },
     {
-      "id": 224021,
-      "title": "The Åre Murders",
-      "overview": "Two resourceful yet troubled detectives investigate a series of crimes in the snowy resort town of Åre.",
-      "rating": 6.7,
-      "first_air_date": "2025-02-06",
-      "poster_url": "https://image.tmdb.org/t/p/w500/rnt9JgTtKGjrBe5sCegnbFP9MbV.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/224021",
+      "id": 456,
+      "title": "The Simpsons",
+      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
+      "rating": 8.0,
+      "first_air_date": "1989-12-17",
+      "poster_url": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/456",
       "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 82596,
-      "title": "Emily in Paris",
-      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
-      "rating": 7.5,
-      "first_air_date": "2020-10-02",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/82596",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 256726,
-      "title": "Tantara",
-      "overview": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
-      "rating": 8.1,
-      "first_air_date": "2026-12-11",
-      "poster_url": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/256726",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 207347,
-      "title": "Blue Box",
-      "overview": "Taiki Inomata loves badminton, but he has a long way to go before he can reach nationals. When Taiki sees upperclassman Chinatsu Kano practicing her heart out on the girls’ basketball team, he falls for her hard. After an unexpected turn of events brings the two closer together, sports might not be the first thing on their minds anymore!",
-      "rating": 7.8,
-      "first_air_date": "2024-10-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/mVAWCCNBxPX3EUf9XhcFff4wW5V.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/207347",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
+        "Disney Plus",
+        "Hulu",
+        "fuboTV",
+        "YouTube TV",
+        "FXNow",
+        "FOX One Amazon Channel"
       ]
     },
     {
       "id": 296244,
       "title": "Frisco King",
       "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "rating": 8.2,
+      "rating": 8.3,
       "first_air_date": "2026-12-18",
       "poster_url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/296244",
@@ -130,15 +111,45 @@
       ]
     },
     {
-      "id": 107113,
-      "title": "Only Murders in the Building",
-      "overview": "Three strangers share an obsession with true crime and suddenly find themselves wrapped up in one.",
-      "rating": 8.4,
-      "first_air_date": "2021-08-31",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/107113",
+      "id": 250307,
+      "title": "The Pitt",
+      "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
+      "rating": 8.7,
+      "first_air_date": "2025-01-09",
+      "poster_url": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/250307",
       "providers": [
-        "Hulu"
+        "HBO Max Amazon Channel",
+        "HBO Max"
+      ]
+    },
+    {
+      "id": 130853,
+      "title": "Bad Monkey",
+      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
+      "rating": 7.2,
+      "first_air_date": "2024-08-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/130853",
+      "providers": [
+        "Apple TV",
+        "Apple TV Amazon Channel"
+      ]
+    },
+    {
+      "id": 64840,
+      "title": "Signal",
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "rating": 8.1,
+      "first_air_date": "2016-01-22",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/64840",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video",
+        "Netflix Standard with Ads",
+        "Amazon Prime Video with Ads",
+        "Tencent Video"
       ]
     }
   ]
