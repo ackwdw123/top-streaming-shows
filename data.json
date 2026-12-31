@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:18:47.952633Z",
+  "generated_at": "2026-12-31T19:29:48.970517Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
@@ -14,6 +14,47 @@
       "providers": [
         "HBO Max Amazon Channel",
         "HBO Max"
+      ]
+    },
+    {
+      "id": 306120,
+      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
+      "overview": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.",
+      "rating": null,
+      "first_air_date": "2027-01-07",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jUBZ1q8ozhqc9YMP88nlvHLRMvh.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/306120",
+      "providers": [
+        "Crunchyroll Amazon Channel"
+      ]
+    },
+    {
+      "id": 46195,
+      "title": "Monogatari",
+      "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
+      "rating": 8.1,
+      "first_air_date": "2009-07-03",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/46195",
+      "providers": [
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel"
+      ]
+    },
+    {
+      "id": 259909,
+      "title": "Dexter: Resurrection",
+      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "rating": 8.6,
+      "first_air_date": "2025-07-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/259909",
+      "providers": [
+        "fuboTV",
+        "Paramount Plus Premium",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
       ]
     },
     {
@@ -36,6 +77,22 @@
       ]
     },
     {
+      "id": 64840,
+      "title": "Signal",
+      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "rating": 8.1,
+      "first_air_date": "2016-01-22",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/64840",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video",
+        "Netflix Standard with Ads",
+        "Amazon Prime Video with Ads",
+        "Tencent Video"
+      ]
+    },
+    {
       "id": 248830,
       "title": "Stick",
       "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
@@ -46,68 +103,6 @@
       "providers": [
         "Apple TV",
         "Apple TV Amazon Channel"
-      ]
-    },
-    {
-      "id": 259909,
-      "title": "Dexter: Resurrection",
-      "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-      "rating": 8.6,
-      "first_air_date": "2025-07-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/259909",
-      "providers": [
-        "fuboTV",
-        "Paramount Plus Premium",
-        "Paramount Plus Apple TV channel",
-        "Paramount+ Amazon Channel",
-        "Paramount+ Roku Premium Channel"
-      ]
-    },
-    {
-      "id": 456,
-      "title": "The Simpsons",
-      "overview": "Set in Springfield, the average American town, the show focuses on the antics and everyday adventures of the Simpson family; Homer, Marge, Bart, Lisa and Maggie, as well as a virtual cast of thousands. Since the beginning, the series has been a pop culture icon, attracting hundreds of celebrities to guest star. The show has also made name for itself in its fearless satirical take on politics, media and American life in general.",
-      "rating": 8.0,
-      "first_air_date": "1989-12-17",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tf0CUEynk6GfmrlHIQKQ5mfFP5P.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/456",
-      "providers": [
-        "Disney Plus",
-        "Hulu",
-        "fuboTV",
-        "YouTube TV",
-        "FXNow",
-        "FOX One Amazon Channel"
-      ]
-    },
-    {
-      "id": 296244,
-      "title": "Frisco King",
-      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "rating": 8.3,
-      "first_air_date": "2026-12-18",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/296244",
-      "providers": [
-        "Paramount Plus Premium",
-        "Paramount Plus Essential",
-        "Paramount Plus Apple TV channel",
-        "Paramount+ Amazon Channel",
-        "Paramount+ Roku Premium Channel"
-      ]
-    },
-    {
-      "id": 291507,
-      "title": "The Body",
-      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
-      "rating": 8.1,
-      "first_air_date": "2026-11-11",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/291507",
-      "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
       ]
     },
     {
@@ -124,32 +119,29 @@
       ]
     },
     {
-      "id": 130853,
-      "title": "Bad Monkey",
-      "overview": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-      "rating": 7.2,
-      "first_air_date": "2024-08-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/130853",
+      "id": 292741,
+      "title": "Nocturne",
+      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
+      "rating": 7.5,
+      "first_air_date": "2026-10-29",
+      "poster_url": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/292741",
       "providers": [
         "Apple TV",
         "Apple TV Amazon Channel"
       ]
     },
     {
-      "id": 64840,
-      "title": "Signal",
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "id": 291507,
+      "title": "The Body",
+      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
       "rating": 8.1,
-      "first_air_date": "2016-01-22",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/64840",
+      "first_air_date": "2026-11-11",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/291507",
       "providers": [
         "Netflix",
-        "Amazon Prime Video",
-        "Netflix Standard with Ads",
-        "Amazon Prime Video with Ads",
-        "Tencent Video"
+        "Netflix Standard with Ads"
       ]
     }
   ]
