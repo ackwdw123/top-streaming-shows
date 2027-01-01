@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:29:48.970517Z",
+  "generated_at": "2027-01-01T19:26:17.773619Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
@@ -17,28 +17,19 @@
       ]
     },
     {
-      "id": 306120,
-      "title": "The Reincarnated Elf Left on a Journey to Master His Magic and with His Extra Lifespan Became a Living Legend",
-      "overview": "After his ordinary life is cut short, Liese is reborn as an elf with a 1,000-year lifespan. Determined to make every minute count, he sets out on a journey of heroic feats, chance encounters, inevitable goodbyes, and a reunion with a girl he once saved. Mastering magic along the way, Liese begins to shape an everlasting legacy.",
-      "rating": null,
-      "first_air_date": "2027-01-07",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jUBZ1q8ozhqc9YMP88nlvHLRMvh.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/306120",
+      "id": 339650,
+      "title": "The Day",
+      "overview": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
+      "rating": 5.7,
+      "first_air_date": "2026-12-31",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/339650",
       "providers": [
-        "Crunchyroll Amazon Channel"
-      ]
-    },
-    {
-      "id": 46195,
-      "title": "Monogatari",
-      "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
-      "rating": 8.1,
-      "first_air_date": "2009-07-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/46195",
-      "providers": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
       ]
     },
     {
@@ -58,51 +49,79 @@
       ]
     },
     {
-      "id": 124364,
-      "title": "FROM",
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "rating": 8.5,
-      "first_air_date": "2022-02-20",
-      "poster_url": "https://image.tmdb.org/t/p/w500/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/124364",
-      "providers": [
-        "Netflix",
-        "fuboTV",
-        "MGM+ Amazon Channel",
-        "Philo",
-        "MGM Plus Roku Premium Channel",
-        "MGM Plus",
-        "Spectrum On Demand",
-        "Netflix Standard with Ads"
-      ]
-    },
-    {
-      "id": 64840,
-      "title": "Signal",
-      "overview": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "id": 46195,
+      "title": "MONOGATARI Series",
+      "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
       "rating": 8.1,
-      "first_air_date": "2016-01-22",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/64840",
+      "first_air_date": "2009-07-03",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/46195",
       "providers": [
-        "Netflix",
-        "Amazon Prime Video",
-        "Netflix Standard with Ads",
-        "Amazon Prime Video with Ads",
-        "Tencent Video"
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel"
       ]
     },
     {
-      "id": 248830,
-      "title": "Stick",
-      "overview": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi—a teenage phenom with immense potential—and maybe save himself.",
-      "rating": 7.4,
-      "first_air_date": "2025-06-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/3zkHz1s4PpukMJRs3npzbGK10iV.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/248830",
+      "id": 337733,
+      "title": "The Fledgling Demon Lord's Starter Shop",
+      "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
+      "rating": null,
+      "first_air_date": "2027-01-04",
+      "poster_url": "https://image.tmdb.org/t/p/w500/AoP1cwERjCibz1QFfQdAkBksNag.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/337733",
       "providers": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel"
+      ]
+    },
+    {
+      "id": 210178,
+      "title": "Black Snow",
+      "overview": "Unsolved murders, missing people, cold cases. How do you cope with not knowing what happened? Detective James Cormack (Travis Fimmel) is focused on solving cold-case mysteries. At the same time, he’s haunted by his personal quest to find his younger brother, who vanished when they were children.",
+      "rating": 7.0,
+      "first_air_date": "2023-01-01",
+      "poster_url": "https://image.tmdb.org/t/p/w500/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/210178",
+      "providers": [
+        "Philo",
+        "AMC Plus Apple TV channel",
+        "AMC+ Amazon Channel",
+        "AMC+ Roku Premium Channel",
+        "AMC+",
+        "Acorn TV",
+        "Sundance Now",
+        "AcornTV Amazon Channel",
+        "Spectrum On Demand",
+        "Acorn TV Apple TV channel"
+      ]
+    },
+    {
+      "id": 296244,
+      "title": "Frisco King",
+      "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
+      "rating": 8.2,
+      "first_air_date": "2026-12-18",
+      "poster_url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/296244",
+      "providers": [
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
+      ]
+    },
+    {
+      "id": 114461,
+      "title": "Ahsoka",
+      "overview": "Former Jedi Knight Ahsoka Tano investigates an emerging threat to a vulnerable galaxy.",
+      "rating": 7.4,
+      "first_air_date": "2023-08-22",
+      "poster_url": "https://image.tmdb.org/t/p/w500/eiJeWeCAEZAmRppnXHiTWDcCd3Q.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/114461",
+      "providers": [
+        "Disney Plus",
+        "Hulu"
       ]
     },
     {
@@ -119,29 +138,15 @@
       ]
     },
     {
-      "id": 292741,
-      "title": "Nocturne",
-      "overview": "When a victim of notorious serial killer Jurek Walter unexpectedly turns up alive, detective Jonah Lynn races against time to find the one person still missing, while his protégé Saga Bauer goes undercover to get answers from the killer himself.",
-      "rating": 7.5,
-      "first_air_date": "2026-10-29",
-      "poster_url": "https://image.tmdb.org/t/p/w500/nyvXVcPnHEwVmqCdzjjCsu1jqhm.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/292741",
-      "providers": [
-        "Apple TV",
-        "Apple TV Amazon Channel"
-      ]
-    },
-    {
-      "id": 291507,
-      "title": "The Body",
-      "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "id": 213375,
+      "title": "VisionQuest",
+      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
       "rating": 8.1,
-      "first_air_date": "2026-11-11",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zleCYDRbW5mKwgZwVK4SNIrKXWx.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/291507",
+      "first_air_date": "2026-10-13",
+      "poster_url": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/213375",
       "providers": [
-        "Netflix",
-        "Netflix Standard with Ads"
+        "Disney Plus"
       ]
     }
   ]
