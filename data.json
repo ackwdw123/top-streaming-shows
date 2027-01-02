@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:26:17.773619Z",
+  "generated_at": "2027-01-02T17:52:50.362389Z",
   "source": "TMDB",
   "region": "US",
   "shows": [
@@ -17,19 +17,16 @@
       ]
     },
     {
-      "id": 339650,
-      "title": "The Day",
-      "overview": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
-      "rating": 5.7,
-      "first_air_date": "2026-12-31",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/339650",
+      "id": 249037,
+      "title": "The Twin",
+      "overview": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
+      "rating": 7.3,
+      "first_air_date": "2027-01-01",
+      "poster_url": "https://image.tmdb.org/t/p/w500/7efTKzY9TpGFWMWIEpYLZSsrR3r.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/249037",
       "providers": [
-        "Paramount Plus Premium",
-        "Paramount Plus Essential",
-        "Paramount Plus Apple TV channel",
-        "Paramount+ Amazon Channel",
-        "Paramount+ Roku Premium Channel"
+        "Netflix",
+        "Netflix Standard with Ads"
       ]
     },
     {
@@ -49,57 +46,23 @@
       ]
     },
     {
-      "id": 46195,
-      "title": "MONOGATARI Series",
-      "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
+      "id": 284029,
+      "title": "The Cat and the Dragon",
+      "overview": "An orphan since hatched, a lone dragon named “Uncle Wings” is taken in by a family of magic-wielding cats and raised as one of their own. As Uncle Wings grows, he becomes the cats’ protector, determined to keep them safe from humans. But as he watches the cats connect with humans using their magic, Uncle Wings slowly starts to warm up to humans in this heartfelt, bittersweet tale.",
       "rating": 8.1,
-      "first_air_date": "2009-07-03",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/46195",
+      "first_air_date": "2026-07-04",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yZ116ytKSsar7EaeDMWyDBbaUQH.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/284029",
       "providers": [
         "Crunchyroll",
         "Crunchyroll Amazon Channel"
-      ]
-    },
-    {
-      "id": 337733,
-      "title": "The Fledgling Demon Lord's Starter Shop",
-      "overview": "Ten years after the hero's victory over the demon lord, the once-bustling village of Beginnerville has fallen quiet. Villager works to keep The Nest, his late father's legendary item shop, afloat by picking up odd jobs. Then one day a mysterious girl with golden eyes appears before Villager, kicking off a dramatic new chapter in his otherwise ordinary life!",
-      "rating": null,
-      "first_air_date": "2027-01-04",
-      "poster_url": "https://image.tmdb.org/t/p/w500/AoP1cwERjCibz1QFfQdAkBksNag.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/337733",
-      "providers": [
-        "Crunchyroll",
-        "Crunchyroll Amazon Channel"
-      ]
-    },
-    {
-      "id": 210178,
-      "title": "Black Snow",
-      "overview": "Unsolved murders, missing people, cold cases. How do you cope with not knowing what happened? Detective James Cormack (Travis Fimmel) is focused on solving cold-case mysteries. At the same time, he’s haunted by his personal quest to find his younger brother, who vanished when they were children.",
-      "rating": 7.0,
-      "first_air_date": "2023-01-01",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8cYzv4vR2u4IA8rx7yk0r8P8uIp.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/210178",
-      "providers": [
-        "Philo",
-        "AMC Plus Apple TV channel",
-        "AMC+ Amazon Channel",
-        "AMC+ Roku Premium Channel",
-        "AMC+",
-        "Acorn TV",
-        "Sundance Now",
-        "AcornTV Amazon Channel",
-        "Spectrum On Demand",
-        "Acorn TV Apple TV channel"
       ]
     },
     {
       "id": 296244,
       "title": "Frisco King",
       "overview": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
-      "rating": 8.2,
+      "rating": 8.0,
       "first_air_date": "2026-12-18",
       "poster_url": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "tmdb_url": "https://www.themoviedb.org/tv/296244",
@@ -125,28 +88,62 @@
       ]
     },
     {
-      "id": 250307,
-      "title": "The Pitt",
-      "overview": "The staff of Pittsburgh's Trauma Medical Center work around the clock to save lives in an overcrowded and underfunded emergency department.",
-      "rating": 8.7,
-      "first_air_date": "2025-01-09",
-      "poster_url": "https://image.tmdb.org/t/p/w500/kvFSpESyBZMjaeOJDx7RS3P1jey.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/250307",
+      "id": 46195,
+      "title": "MONOGATARI Series",
+      "overview": "Koyomi Araragi, a high school student, finds himself constantly encountering girls afflicted by supernatural \"oddities.\" He dedicates himself to helping them, often with the aid of the eccentric specialist Meme Oshino. Each arc talks about a different girl's unique struggle and the mysterious cause of their affliction. The series explores themes of adolescence, personal growth, and the complexities of human relationships. It's known for its witty dialogue, stylistic animation, and unique narrative structure.",
+      "rating": 8.1,
+      "first_air_date": "2009-07-03",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zCEjjb1NH3LLsWeZx47wOeqkezf.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/46195",
       "providers": [
-        "HBO Max Amazon Channel",
-        "HBO Max"
+        "Crunchyroll",
+        "Crunchyroll Amazon Channel"
       ]
     },
     {
-      "id": 213375,
-      "title": "VisionQuest",
-      "overview": "With a bounty on his head, Vision must confront his nature and resist Ultron's influence to survive.",
-      "rating": 8.1,
-      "first_air_date": "2026-10-13",
-      "poster_url": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "tmdb_url": "https://www.themoviedb.org/tv/213375",
+      "id": 339650,
+      "title": "The Day",
+      "overview": "In a tense one-day heist, lead negotiator DI Voxley forms an unlikely alliance with hostage-taker Luke. Told from dual perspectives, Vox is determined to secure the hostages' safety while Luke grapples with other personal motives.",
+      "rating": 7.4,
+      "first_air_date": "2026-12-31",
+      "poster_url": "https://image.tmdb.org/t/p/w500/6hns2Gfo7U3ageBUGrNfDkW8SmU.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/339650",
       "providers": [
-        "Disney Plus"
+        "Paramount Plus Premium",
+        "Paramount Plus Essential",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel"
+      ]
+    },
+    {
+      "id": 336994,
+      "title": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+      "overview": "After dying of an illness, a young woman is reincarnated as Celine! Except Celine is the spoiled, overweight, and unpopular villainess of a novel, destined to die at the prince's hands. Determined to escape her fate, she vows to change her ways and live in peace. But just as things start looking up, the prince takes an unexpected interest in her. Will she get the peaceful life she longs for?",
+      "rating": null,
+      "first_air_date": "2027-01-01",
+      "poster_url": "https://image.tmdb.org/t/p/w500/AalM49CPorKxgFFOBBKOPyAyi3P.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/336994",
+      "providers": [
+        "Crunchyroll Amazon Channel"
+      ]
+    },
+    {
+      "id": 117488,
+      "title": "Yellowjackets",
+      "overview": "This equal parts survival epic, psychological horror story and coming-of-age drama tells the saga of a team of wildly talented high school girls soccer players who become the (un)lucky survivors of a plane crash deep in the remote northern wilderness. The series chronicles their descent from a complicated but thriving team to savage clans, while also tracking the lives they’ve attempted to piece back together nearly 25 years later.",
+      "rating": 7.4,
+      "first_air_date": "2021-11-14",
+      "poster_url": "https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+      "tmdb_url": "https://www.themoviedb.org/tv/117488",
+      "providers": [
+        "Netflix",
+        "fuboTV",
+        "Paramount Plus Premium",
+        "Paramount Plus Apple TV channel",
+        "Paramount+ Amazon Channel",
+        "Paramount+ Roku Premium Channel",
+        "Netflix Standard with Ads"
       ]
     }
   ]
